@@ -1,0 +1,1014 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PRETTIFY - Cosmetic Tattoo Studio & Academy – Wir sind spezialisiert auf Microblading, Permanent Make-up und Scalp Micropigmentation und unterstre</title>
+<meta name="description" content="PRETTIFY - Cosmetic Tattoo Studio & Academy in Hamburg – Wir sind spezialisiert auf Microblading, Permanent Make-up und Scalp Micropigmentation und unterstre. Individuelle Tattoos mit persönlicher Beratung.">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="http://www.prettify.de/">
+<meta property="og:title" content="PRETTIFY - Cosmetic Tattoo Studio & Academy – Wir sind spezialisiert auf Microblading, Permanent Make-up und Scalp Micropigmentation und unterstre">
+<meta property="og:description" content="PRETTIFY - Cosmetic Tattoo Studio & Academy in Hamburg – Individuelle Tattoos mit persönlicher Beratung.">
+<meta property="og:image" content="https://images.unsplash.com/photo-1598371839696-5c5bb1c12e38?w=1920&q=85">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=DM+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+<style>
+/* === VESNA INK DESIGN SYSTEM === */
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+
+:root {
+  --background: 230 20% 7%;
+  --foreground: 0 0% 98%;
+  --card: 230 18% 11%;
+  --card-foreground: 0 0% 98%;
+  --primary: 38 92% 58%;
+  --primary-foreground: 230 20% 7%;
+  --secondary: 230 16% 16%;
+  --muted: 230 14% 22%;
+  --muted-foreground: 230 10% 58%;
+  --border: 230 14% 18%;
+  --gold: 38 92% 58%;
+  --gold-light: 42 95% 72%;
+  --gold-dark: 35 90% 45%;
+  --rose: 340 82% 62%;
+  --violet: 270 75% 65%;
+  --cyan: 185 85% 55%;
+  --glass-white: 0 0% 100%;
+  --glass-overlay: 230 20% 12%;
+  --radius: 1.25rem;
+  /* Builder override */
+  --accent: #D4A853;
+}
+
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: 'DM Sans', -apple-system, system-ui, sans-serif;
+  background: hsl(var(--background));
+  color: hsl(var(--foreground));
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+.font-display {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+/* === GLASS CARDS === */
+.glass-card {
+  position: relative;
+  overflow: hidden;
+  border-radius: 1.5rem;
+  background: linear-gradient(135deg, hsl(var(--glass-overlay) / 0.92) 0%, hsl(var(--glass-overlay) / 0.85) 100%);
+  backdrop-filter: blur(16px) saturate(150%);
+  -webkit-backdrop-filter: blur(16px) saturate(150%);
+  border: 1px solid hsl(var(--glass-white) / 0.1);
+  box-shadow: 0 20px 50px -15px rgba(0,0,0,0.5);
+}
+
+.glass-card-subtle {
+  position: relative;
+  overflow: hidden;
+  border-radius: 1.25rem;
+  background: linear-gradient(145deg, hsl(var(--glass-white) / 0.08) 0%, hsl(var(--glass-white) / 0.04) 100%);
+  backdrop-filter: blur(12px) saturate(140%);
+  -webkit-backdrop-filter: blur(12px) saturate(140%);
+  border: 1px solid hsl(var(--glass-white) / 0.08);
+  transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
+}
+.glass-card-subtle:hover {
+  border-color: hsl(var(--glass-white) / 0.15);
+  background: linear-gradient(145deg, hsl(var(--glass-white) / 0.1) 0%, hsl(var(--glass-white) / 0.04) 100%);
+  box-shadow: 0 20px 40px -20px rgba(0,0,0,0.4);
+}
+
+/* === GOLD TEXT === */
+.gold-text {
+  background: linear-gradient(135deg, hsl(var(--gold)) 0%, hsl(var(--gold-light)) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* === GOLD GRADIENT === */
+.gold-gradient {
+  background: linear-gradient(135deg, hsl(var(--gold)) 0%, hsl(var(--gold-light)) 40%, hsl(var(--gold)) 100%);
+}
+
+/* === BUTTONS === */
+.btn-premium {
+  position: relative;
+  overflow: hidden;
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 500;
+  border-radius: 1.25rem;
+  background: linear-gradient(135deg, hsl(var(--gold)) 0%, hsl(var(--gold-dark)) 100%);
+  color: hsl(var(--primary-foreground));
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 4px 15px -3px hsl(var(--gold) / 0.4), 0 0 0 1px hsl(var(--gold-light) / 0.2) inset;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  padding: 1rem 2.5rem;
+  font-size: 1.125rem;
+}
+.btn-premium:hover {
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 8px 25px -5px hsl(var(--gold) / 0.5), 0 0 0 1px hsl(var(--gold-light) / 0.3) inset;
+}
+
+.btn-whatsapp {
+  position: relative;
+  overflow: hidden;
+  font-family: 'DM Sans', sans-serif;
+  font-weight: 500;
+  border-radius: 1.25rem;
+  background: linear-gradient(135deg, #25D366 0%, #128C7E 100%);
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  box-shadow: 0 4px 15px -3px rgba(37,211,102,0.4), 0 0 0 1px rgba(255,255,255,0.1) inset;
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  padding: 1rem 2.5rem;
+  font-size: 1.125rem;
+}
+.btn-whatsapp:hover {
+  transform: translateY(-2px) scale(1.02);
+  box-shadow: 0 8px 25px -5px rgba(37,211,102,0.5), 0 0 0 1px rgba(255,255,255,0.15) inset;
+}
+
+/* === HOVER LIFT === */
+.hover-lift {
+  transition: all 0.5s ease-out;
+  will-change: transform;
+}
+.hover-lift:hover {
+  transform: translateY(-4px) scale(1.01);
+  box-shadow: 0 25px 60px -15px rgba(0,0,0,0.5), 0 0 60px -20px hsl(var(--gold) / 0.25);
+}
+
+/* === LAYOUT === */
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.5rem;
+}
+
+img { max-width: 100%; height: auto; display: block; }
+a { color: inherit; text-decoration: none; }
+
+/* === ANIMATIONS === */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes float {
+  0%, 100% { transform: translateY(0) translateX(0) scale(1); }
+  33% { transform: translateY(-20px) translateX(10px) scale(1.05); }
+  66% { transform: translateY(10px) translateX(-15px) scale(0.95); }
+}
+@keyframes shimmer {
+  0% { background-position: -200% 0; }
+  100% { background-position: 200% 0; }
+}
+@keyframes scrollMarquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+.animate-fade-in { animation: fadeIn 0.5s ease-out forwards; }
+.animate-slide-up { animation: slideUp 0.6s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+
+/* Floating orbs */
+.orb {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(60px);
+  pointer-events: none;
+  animation: float 8s ease-in-out infinite;
+}
+
+/* === HERO SECTION === */
+.hero {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+.hero-bg {
+  position: absolute;
+  inset: 0;
+}
+.hero-bg img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, hsl(var(--background) / 0.80), hsl(var(--background) / 0.70), hsl(var(--background)));
+}
+.hero-glow {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at top right, hsl(var(--gold) / 0.15) 0%, transparent 50%);
+}
+.hero-content {
+  position: relative;
+  z-index: 10;
+  text-align: center;
+  max-width: 56rem;
+  padding: 0 1.5rem;
+}
+.hero-studio-name {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 1.125rem;
+  letter-spacing: 0.3em;
+  text-transform: uppercase;
+  color: hsl(var(--gold));
+}
+.hero h1 {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-weight: 300;
+  font-size: clamp(2.5rem, 7vw, 5rem);
+  line-height: 1.1;
+  margin: 2rem 0;
+}
+.hero h1 .accent {
+  font-weight: 500;
+}
+.hero-sub {
+  color: hsl(var(--muted-foreground));
+  font-size: 1.125rem;
+  max-width: 36rem;
+  margin: 0 auto 2rem;
+  font-weight: 300;
+  line-height: 1.7;
+}
+.hero-artist {
+  color: hsl(var(--muted-foreground) / 0.6);
+  font-size: 0.875rem;
+  font-weight: 300;
+  font-style: italic;
+  margin-top: 3rem;
+}
+.scroll-indicator {
+  position: absolute;
+  bottom: 2rem;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 1px;
+  height: 4rem;
+  background: linear-gradient(to bottom, hsl(var(--gold) / 0.5), transparent);
+  animation: fadeIn 1s ease-out 0.8s both;
+}
+
+/* === MARQUEE === */
+.marquee-section {
+  padding: 1.5rem 0;
+  background: hsl(var(--card));
+  border-top: 1px solid hsl(var(--border));
+  border-bottom: 1px solid hsl(var(--border));
+  overflow: hidden;
+}
+.marquee-track {
+  display: flex;
+  animation: scrollMarquee 30s linear infinite;
+  width: max-content;
+}
+.marquee-item {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+  padding: 0 2rem;
+  white-space: nowrap;
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 1.125rem;
+  font-weight: 400;
+  color: hsl(var(--muted-foreground));
+  letter-spacing: 0.05em;
+}
+.marquee-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: hsl(var(--gold) / 0.5);
+  flex-shrink: 0;
+}
+
+/* === SERVICES === */
+.services {
+  padding: 6rem 0;
+  background: hsl(var(--card) / 0.5);
+}
+.section-header {
+  text-align: center;
+  margin-bottom: 4rem;
+}
+.section-header h2 {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-weight: 300;
+  font-size: clamp(2rem, 4vw, 3.25rem);
+  margin-bottom: 1rem;
+}
+.section-divider {
+  width: 4rem;
+  height: 1px;
+  background: hsl(var(--gold));
+  margin: 0 auto;
+}
+.services-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 2rem;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+.service-card {
+  padding: 2.5rem 2rem;
+  text-align: center;
+}
+.service-icon {
+  width: 4rem;
+  height: 4rem;
+  margin: 0 auto 1.5rem;
+  border-radius: 50%;
+  background: hsl(var(--gold) / 0.1);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.service-icon svg {
+  width: 2rem;
+  height: 2rem;
+  color: hsl(var(--gold));
+  stroke: hsl(var(--gold));
+  fill: none;
+  stroke-width: 1.5;
+}
+.service-card h3 {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 1.25rem;
+  font-weight: 500;
+  margin-bottom: 0.75rem;
+}
+.service-card p {
+  color: hsl(var(--muted-foreground));
+  font-weight: 300;
+  line-height: 1.7;
+  font-size: 0.95rem;
+}
+
+/* === ABOUT === */
+.about {
+  padding: 6rem 0;
+}
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: center;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+.about-image {
+  border-radius: 1.5rem;
+  overflow: hidden;
+  aspect-ratio: 4/5;
+}
+.about-image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.about-text h2 {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-weight: 300;
+  font-size: clamp(2rem, 4vw, 2.75rem);
+  margin-bottom: 1.5rem;
+}
+.about-text p {
+  color: hsl(var(--muted-foreground));
+  font-weight: 300;
+  line-height: 1.8;
+  margin-bottom: 1rem;
+}
+.about-info {
+  margin-top: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+.about-info-item {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  color: hsl(var(--muted-foreground));
+  font-size: 0.95rem;
+}
+.about-info-item svg {
+  width: 1.25rem;
+  height: 1.25rem;
+  stroke: hsl(var(--gold));
+  fill: none;
+  stroke-width: 1.5;
+  flex-shrink: 0;
+}
+
+/* === GALLERY === */
+.gallery {
+  padding: 6rem 0;
+  overflow: hidden;
+}
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+.gallery-item {
+  position: relative;
+  border-radius: 1rem;
+  overflow: hidden;
+  aspect-ratio: 4/5;
+  cursor: pointer;
+}
+.gallery-item img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.5s ease;
+}
+.gallery-item:hover img {
+  transform: scale(1.1);
+}
+.gallery-item::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to top, hsl(var(--background) / 0.9), transparent 50%);
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+.gallery-item:hover::after {
+  opacity: 1;
+}
+
+/* === PROCESS === */
+.process {
+  padding: 6rem 0;
+  background: hsl(var(--card) / 0.3);
+}
+.process-steps {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 2rem;
+  max-width: 1000px;
+  margin: 0 auto;
+  position: relative;
+}
+.process-steps::before {
+  content: '';
+  position: absolute;
+  top: 2rem;
+  left: 4rem;
+  right: 4rem;
+  height: 1px;
+  background: hsl(var(--border));
+}
+.process-step {
+  text-align: center;
+  position: relative;
+}
+.step-number {
+  position: relative;
+  z-index: 2;
+  width: 4rem;
+  height: 4rem;
+  margin: 0 auto 1rem;
+  border-radius: 50%;
+  background: hsl(var(--background));
+  border: 2px solid hsl(var(--gold));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.step-number span {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 1.25rem;
+  font-weight: 500;
+}
+.process-step h3 {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 1.125rem;
+  font-weight: 500;
+  margin-bottom: 0.5rem;
+}
+.process-step p {
+  color: hsl(var(--muted-foreground));
+  font-weight: 300;
+  font-size: 0.875rem;
+  line-height: 1.6;
+}
+
+/* === FOOTER CTA === */
+.footer-cta {
+  padding: 6rem 0;
+  position: relative;
+  overflow: hidden;
+}
+.footer-cta-glow {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at center, hsl(var(--gold) / 0.08) 0%, transparent 60%);
+}
+.footer-cta-content {
+  position: relative;
+  z-index: 10;
+  text-align: center;
+  max-width: 36rem;
+  margin: 0 auto;
+}
+.footer-cta h2 {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-weight: 300;
+  font-size: clamp(2rem, 4vw, 3.25rem);
+  margin-bottom: 1rem;
+}
+.footer-cta-sub {
+  color: hsl(var(--muted-foreground));
+  font-weight: 300;
+  margin-bottom: 2.5rem;
+}
+
+/* === FOOTER === */
+.footer {
+  border-top: 1px solid hsl(var(--border));
+  padding: 3rem 0;
+}
+.footer-inner {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.5rem;
+}
+.footer-brand h3 {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 1.5rem;
+  font-weight: 500;
+}
+.footer-brand p {
+  color: hsl(var(--muted-foreground));
+  font-size: 0.875rem;
+  margin-top: 0.25rem;
+}
+.footer-socials {
+  display: flex;
+  gap: 1.5rem;
+}
+.footer-socials a {
+  color: hsl(var(--muted-foreground));
+  transition: color 0.3s;
+}
+.footer-socials a:hover {
+  color: hsl(var(--gold));
+}
+.footer-socials svg {
+  width: 1.25rem;
+  height: 1.25rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.5;
+}
+.footer-copy {
+  color: hsl(var(--muted-foreground) / 0.6);
+  font-size: 0.875rem;
+}
+.footer-links {
+  display: flex;
+  gap: 1.5rem;
+  margin-top: 0.5rem;
+}
+.footer-links a {
+  color: hsl(var(--muted-foreground) / 0.6);
+  font-size: 0.75rem;
+  transition: color 0.3s;
+}
+.footer-links a:hover {
+  color: hsl(var(--gold));
+}
+
+/* === CONTACT INFO === */
+.contact-bar {
+  padding: 4rem 0 2rem;
+}
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 2rem;
+  max-width: 900px;
+  margin: 0 auto;
+}
+.contact-item {
+  text-align: center;
+  padding: 1.5rem;
+}
+.contact-item svg {
+  width: 1.5rem;
+  height: 1.5rem;
+  stroke: hsl(var(--gold));
+  fill: none;
+  stroke-width: 1.5;
+  margin: 0 auto 0.75rem;
+}
+.contact-item h4 {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+  font-size: 1rem;
+  font-weight: 500;
+  margin-bottom: 0.25rem;
+  color: hsl(var(--foreground));
+}
+.contact-item p {
+  color: hsl(var(--muted-foreground));
+  font-size: 0.875rem;
+  font-weight: 300;
+}
+
+/* === RESPONSIVE === */
+@media (max-width: 768px) {
+  .about-grid {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+  }
+  .about-image { max-width: 400px; margin: 0 auto; }
+  .gallery-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .process-steps {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .process-steps::before { display: none; }
+  .footer-inner {
+    flex-direction: column;
+    text-align: center;
+  }
+  .services-grid {
+    grid-template-columns: 1fr;
+    max-width: 400px;
+  }
+}
+
+@media (max-width: 480px) {
+  .gallery-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 0.5rem;
+  }
+  .process-steps {
+    grid-template-columns: 1fr 1fr;
+  }
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Reduced motion */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+  .marquee-track { animation: none !important; }
+  .orb { animation: none !important; }
+}
+</style>
+
+    <style>
+    /* SYSTEMS v4 — Vesna Ink Gold Theme (no override needed) */
+    </style>
+    </head>
+<body>
+
+<!-- ============ HERO SECTION ============ -->
+<section class="hero">
+  <div class="hero-bg">
+    <img src="https://images.unsplash.com/photo-1598371839696-5c5bb1c12e38?w=1920&q=85" alt="PRETTIFY - Cosmetic Tattoo Studio & Academy – Tattoo Studio" loading="eager">
+    <div class="hero-overlay"></div>
+    <div class="hero-glow"></div>
+  </div>
+
+  <!-- Decorative orbs -->
+  <div class="orb" style="top:5rem;right:2rem;width:18rem;height:18rem;background:radial-gradient(circle,hsl(var(--gold)/0.08) 0%,transparent 70%)"></div>
+  <div class="orb" style="bottom:5rem;left:2rem;width:24rem;height:24rem;background:radial-gradient(circle,hsl(var(--gold)/0.05) 0%,transparent 70%);animation-delay:-3s"></div>
+
+  <div class="hero-content">
+    <div class="animate-fade-in">
+      <span class="hero-studio-name">PRETTIFY - Cosmetic Tattoo Studio & Academy</span>
+    </div>
+
+    <h1 class="animate-slide-up" style="animation-delay:0.1s">
+      Ihr Laecheln in besten Haenden: Unsere Experten für natürliche Erscheinung
+    </h1>
+
+    <p class="hero-sub animate-slide-up" style="animation-delay:0.2s">
+      Täuschend echt wirkende Ergebnisse für Microblading, Permanent Make-up und Scalp Micropigmentation - Entdecken Sie unsere Dienstleistungen in Hamburg
+    </p>
+
+    <div class="animate-slide-up" style="animation-delay:0.3s">
+      <a href="https://wa.me/494043096438" target="_blank" rel="noopener" class="btn-premium" style="border-radius:9999px">
+        Jetzt Termin anfragen
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </a>
+    </div>
+
+    <div class="hero-artist animate-fade-in" style="animation-delay:0.5s">
+      <p>– Iris Langen & Kay Elpers, Tattoo Artist</p>
+    </div>
+  </div>
+
+  <div class="scroll-indicator"></div>
+</section>
+
+<!-- ============ MARQUEE ============ -->
+<div class="marquee-section">
+  <div class="marquee-track">
+    <span class="marquee-item"><span class="marquee-dot"></span></span> <span class="marquee-item"><span class="marquee-dot"></span></span> <span class="marquee-item"><span class="marquee-dot"></span></span>
+    <span class="marquee-item"><span class="marquee-dot"></span></span> <span class="marquee-item"><span class="marquee-dot"></span></span> <span class="marquee-item"><span class="marquee-dot"></span></span>
+  </div>
+</div>
+
+<!-- ============ SERVICES ============ -->
+<section class="services" id="leistungen">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="font-display">Unsere <span class="gold-text">Leistungen</span></h2>
+      <div class="section-divider"></div>
+    </div>
+
+    <div class="services-grid">
+      <div class="glass-card-subtle service-card hover-lift">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24"><path d="M12 19l7-7 3 3-7 7-3-3z"/><path d="M18 13l-1.5-7.5L2 2l3.5 14.5L13 18l5-5z"/><path d="M2 2l7.586 7.586"/><circle cx="11" cy="11" r="2"/></svg>
+        </div>
+        <h3></h3>
+        <p>Individuelle Tattoos nach deinen Wünschen – mit persönlicher Beratung und Liebe zum Detail.</p>
+      </div>
+
+      <div class="glass-card-subtle service-card hover-lift">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>
+        </div>
+        <h3></h3>
+        <p>Professionelle Arbeit mit höchsten Hygienestandards für ein perfektes Ergebnis.</p>
+      </div>
+
+      <div class="glass-card-subtle service-card hover-lift">
+        <div class="service-icon">
+          <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+        </div>
+        <h3></h3>
+        <p>Klare Planung, faire Preise und transparente Kommunikation von Anfang an.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ABOUT ============ -->
+<section class="about" id="ueber-uns">
+  <div class="container">
+    <div class="about-grid">
+      <div class="about-image glass-card" style="padding:0;border-radius:1.5rem">
+        <img src="https://images.unsplash.com/photo-1598371839696-5c5bb1c12e38?w=1200&q=85" alt="Iris Langen & Kay Elpers – PRETTIFY - Cosmetic Tattoo Studio & Academy" loading="lazy">
+      </div>
+      <div class="about-text">
+        <h2 class="font-display">Über <span class="gold-text">PRETTIFY - Cosmetic Tattoo Studio & Academy</span></h2>
+        <p>
+          Unsere erfahrenen Experten aus der Welt der Permanent Make-up bieten Ihnen persönliche, individuelle Dienstleistungen. Mit unseren hochwertigen Materialien und unserem sauberen, hygienischen Arbeitsverfahren sorgen wir für Ihre Sicherheit und Zufriedenheit. Lassen Sie sich in Hamburg von uns verwöhnen<p><strong>Iris Langen & Kay Elpers</strong> — Studio-Inhaber</p>
+        </p>
+        <div class="about-info">
+          <div class="about-info-item">
+            <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+            <span>Paulinenallee 28, 20259 Hamburg</span>
+          </div>
+          <div class="about-info-item">
+            <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+            <span>Mo – Fr: 10:00 – 19:00 Uhr</span>
+          </div>
+          <div class="about-info-item">
+            <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            <span>040 43096438</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GALLERY ============ -->
+<section class="gallery" id="galerie">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="font-display">Unsere <span class="gold-text">Arbeiten</span></h2>
+      <p style="color:hsl(var(--muted-foreground));margin-top:1rem;font-weight:300">Entdecke einzigartige Tattoo-Kunst aus unserem Studio</p>
+      <div class="section-divider" style="margin-top:1rem"></div>
+    </div>
+
+    <div class="gallery-grid">
+      <div class="gallery-item"><img src="https://images.unsplash.com/photo-1611501275019-9b5cda994e8d?w=800&q=85" alt="Tattoo Arbeit 1" loading="lazy"></div>
+      <div class="gallery-item"><img src="https://images.unsplash.com/photo-1598371839696-5c5bb1c12e38?w=800&q=85" alt="Tattoo Arbeit 2" loading="lazy"></div>
+      <div class="gallery-item"><img src="https://images.unsplash.com/photo-1590246814883-57764d17b6f2?w=800&q=85" alt="Tattoo Arbeit 3" loading="lazy"></div>
+      <div class="gallery-item"><img src="https://images.unsplash.com/photo-1598371839696-5c5bb1c12e38?w=1920&q=85" alt="Tattoo Arbeit 4" loading="lazy"></div>
+      <div class="gallery-item"><img src="https://images.unsplash.com/photo-1598371839696-5c5bb1c12e38?w=1200&q=85" alt="Tattoo Arbeit 5" loading="lazy"></div>
+      <div class="gallery-item"><img src="https://images.unsplash.com/photo-1598371839696-5c5bb1c12e38?w=1920&q=85" alt="Tattoo Arbeit 6" loading="lazy"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROCESS ============ -->
+<section class="process" id="ablauf">
+  <div class="container">
+    <div class="section-header">
+      <h2 class="font-display">So läuft es <span class="gold-text">ab</span></h2>
+      <div class="section-divider"></div>
+    </div>
+
+    <div class="process-steps">
+      <div class="process-step">
+        <div class="step-number"><span class="gold-text">01</span></div>
+        <h3>Kontakt aufnehmen</h3>
+        <p>Schreibe uns per WhatsApp oder ruf an – wir melden uns schnell zurück.</p>
+      </div>
+      <div class="process-step">
+        <div class="step-number"><span class="gold-text">02</span></div>
+        <h3>Beratungsgespräch</h3>
+        <p>Wir besprechen dein Wunschmotiv, Größe, Platzierung und Stil.</p>
+      </div>
+      <div class="process-step">
+        <div class="step-number"><span class="gold-text">03</span></div>
+        <h3>Design & Entwurf</h3>
+        <p>Wir erstellen deinen individuellen Entwurf zur Freigabe.</p>
+      </div>
+      <div class="process-step">
+        <div class="step-number"><span class="gold-text">04</span></div>
+        <h3>Dein Tattoo-Termin</h3>
+        <p>Am vereinbarten Termin wird dein Tattoo professionell umgesetzt.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT INFO ============ -->
+<div class="contact-bar">
+  <div class="container">
+    <div class="contact-grid">
+      <div class="contact-item glass-card-subtle">
+        <svg viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        <h4>Adresse</h4>
+        <p>Paulinenallee 28, 20259 Hamburg</p>
+      </div>
+      <div class="contact-item glass-card-subtle">
+        <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        <h4>Telefon</h4>
+        <p>040 43096438</p>
+      </div>
+      <div class="contact-item glass-card-subtle">
+        <svg viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+        <h4>Öffnungszeiten</h4>
+        <p>Mo – Fr: 10:00 – 19:00 Uhr</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- ============ FOOTER CTA ============ -->
+
+<!-- Portal Section — what customers get after registration -->
+<section style="background:#0f1a2e;padding:80px 0;position:relative;overflow:hidden;">
+  <div class="c" style="max-width:1100px;margin:0 auto;padding:0 24px;">
+    <div style="text-align:center;margin-bottom:48px;">
+      <p style="font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#c9a96e;margin-bottom:12px;font-weight:600;">Ihr Kundenportal</p>
+      <h2 style="font-size:clamp(1.8rem,3vw,2.5rem);font-weight:700;color:#ffffff;margin-bottom:16px;line-height:1.2;">
+        Alles in einem <em style="font-style:italic;color:#c9a96e;">System</em>
+      </h2>
+      <p style="color:rgba(255,255,255,0.6);font-size:1rem;line-height:1.7;max-width:540px;margin:0 auto;">
+        Ihre Kunden registrieren sich einmalig und verwalten alles selbst — Termine, Nachrichten, Unterlagen. Sie sehen live was im Dashboard passiert.
+      </p>
+    </div>
+    <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;margin-bottom:48px;">
+      <div style="background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:16px;padding:24px;">
+        <div style="font-size:24px;margin-bottom:12px;">📅</div>
+        <h4 style="color:#fff;font-weight:600;margin-bottom:8px;font-size:0.95rem;">Termine online buchen</h4>
+        <p style="color:rgba(255,255,255,0.55);font-size:0.85rem;line-height:1.6;">24/7 — ohne Anruf, ohne Warteschleife</p>
+      </div>
+      <div style="background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:16px;padding:24px;">
+        <div style="font-size:24px;margin-bottom:12px;">💬</div>
+        <h4 style="color:#fff;font-weight:600;margin-bottom:8px;font-size:0.95rem;">Direkte Kommunikation</h4>
+        <p style="color:rgba(255,255,255,0.55);font-size:0.85rem;line-height:1.6;">Nachrichten, Fotos, Rückmeldungen — alles an einem Ort</p>
+      </div>
+      <div style="background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:16px;padding:24px;">
+        <div style="font-size:24px;margin-bottom:12px;">📁</div>
+        <h4 style="color:#fff;font-weight:600;margin-bottom:8px;font-size:0.95rem;">Alles digital</h4>
+        <p style="color:rgba(255,255,255,0.55);font-size:0.85rem;line-height:1.6;">Unterlagen, Rechnungen, Dokumente — jederzeit abrufbar</p>
+      </div>
+      <div style="background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:16px;padding:24px;">
+        <div style="font-size:24px;margin-bottom:12px;">🎁</div>
+        <h4 style="color:#fff;font-weight:600;margin-bottom:8px;font-size:0.95rem;">Treue belohnen</h4>
+        <p style="color:rgba(255,255,255,0.55);font-size:0.85rem;line-height:1.6;">Exklusive Angebote für registrierte Stammkunden</p>
+      </div>
+    </div>
+    <div style="text-align:center;">
+      <a href="https://wa.me/4915126186817" target="_blank" style="display:inline-block;background:linear-gradient(135deg,#c9a96e,#a07840);color:#0a0a0a;font-weight:700;font-size:1rem;padding:16px 40px;border-radius:100px;text-decoration:none;">
+        Jetzt System kaufen
+      </a>
+      <p style="margin-top:12px;font-size:13px;color:rgba(255,255,255,0.35);">Schreiben Sie uns — wir antworten heute noch.</p>
+    </div>
+  </div>
+</section>
+
+<section class="footer-cta">
+  <div class="footer-cta-glow"></div>
+  <div class="container">
+    <div class="footer-cta-content">
+      <h2 class="font-display">Bereit für dein <span class="gold-text">nächstes Tattoo</span>?</h2>
+      <p class="footer-cta-sub">Lass uns deine Vision zum Leben erwecken.</p>
+      <a href="https://wa.me/494043096438" target="_blank" rel="noopener" class="btn-whatsapp">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        WhatsApp öffnen
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <h3 class="font-display gold-text">PRETTIFY - Cosmetic Tattoo Studio & Academy</h3>
+        <p>Tattoo Studio Hamburg</p>
+      </div>
+
+      <div class="footer-socials">
+        <a href="https://instagram.com/prettifystudioshamburg" target="_blank" rel="noopener" aria-label="Instagram">
+          <svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+        </a>
+        <a href="mailto:iris@prettify.de" aria-label="E-Mail">
+          <svg viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        </a>
+        <a href="https://wa.me/494043096438" target="_blank" rel="noopener" aria-label="WhatsApp">
+          <svg viewBox="0 0 24 24" fill="currentColor" stroke="none" stroke-width="0"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+        </a>
+      </div>
+
+      <div>
+        <p class="footer-copy">&copy; 2025 PRETTIFY - Cosmetic Tattoo Studio & Academy. Alle Rechte vorbehalten.</p>
+        <div class="footer-links">
+          <a href="#">Impressum</a>
+          <a href="#">Datenschutz</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Schema.org Structured Data -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TattooParlor",
+  "name": "PRETTIFY - Cosmetic Tattoo Studio & Academy",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Paulinenallee 28, 20259 Hamburg",
+    "addressLocality": "Hamburg"
+  },
+  "telephone": "040 43096438",
+  "email": "iris@prettify.de",
+  "url": "http://www.prettify.de/",
+  "openingHours": "Mo – Fr: 10:00 – 19:00 Uhr"
+}
+</script>
+</body>
+</html>
